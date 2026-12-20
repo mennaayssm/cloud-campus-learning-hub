@@ -11,7 +11,7 @@
 ### Menna Ayssem
 - Issues: #1, #2
 - Branch: menna-problem-statement
-- Pull Requests: #menna-pr-number
+- Pull Requests: #7
 - Reviewed: PR #6
 
 ### Nada Osama Ahmed
