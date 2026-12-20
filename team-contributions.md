@@ -11,13 +11,13 @@
 ### Menna Ayssem
 - Issues: #1, #2
 - Branch: menna-problem-statement
-- Pull Request: #menna-pr-number
-- Reviewed: PR #nada-pr-number
+- Pull Requests: #menna-pr-number
+- Reviewed: PR #6
 
 ### Nada Osama Ahmed
 - Issues: #3, #4
 - Branches:
   - nada4osama55-oss-patch-1
   - nada4osama55-oss-patch-2
-- Pull Request: #nada-pr-number
+- Pull Requests :  #5, #6
 - Reviewed: PR #menna-pr-number
