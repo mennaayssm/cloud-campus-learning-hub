@@ -10,12 +10,14 @@
 
 ### Menna Ayssem
 - Issues: #1, #2
-- Branch: menna-branch-name
+- Branch: menna-problem-statement
 - Pull Request: #menna-pr-number
 - Reviewed: PR #nada-pr-number
 
 ### Nada Osama Ahmed
 - Issues: #3, #4
-- Branch: nada-branch-name
+- Branches:
+  - nada4osama55-oss-patch-1
+  - nada4osama55-oss-patch-2
 - Pull Request: #nada-pr-number
 - Reviewed: PR #menna-pr-number
