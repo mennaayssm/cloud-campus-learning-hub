@@ -8,7 +8,7 @@
 
 ## Workflow Details
 
-### Menna Ayssem
+### Menna Ayssm
 - Issues: #1, #2
 - Branch: menna-problem-statement
 - Pull Requests: #7
